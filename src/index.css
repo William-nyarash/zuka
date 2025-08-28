@@ -1,0 +1,17 @@
+@import "tailwindcss";
+:root {
+  --font-fragment-mono: "Fragment Mono", monospace;
+  --font-manrope: "Manrope", sans-serif;
+  --font-modak: "Modak", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+}
+
+/* 
+* {
+  margin:0;
+  box-sizing: border-box;
+} */
+
+.gradient-text {
+  background-image: linear-gradient(45deg, #3779cb7a, #0c1ae5, #070739);
+}
